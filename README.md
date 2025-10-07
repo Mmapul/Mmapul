@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Mmapule
 - 👀 I’m interested in web development
-- 🌱 I’m currently learning CSS
+- 🌱 I’m currently learning Javascript
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me OTW
 - 😄 Pronouns: ...
