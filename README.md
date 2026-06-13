@@ -1,10 +1,9 @@
 - 👋 Hi, I’m @Mmapule
-- 👀 I’m interested in web development
-- 🌱 I’m currently learning Javascript
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me OTW
-- 😄 Pronouns: ...
-- ⚡ Fun fact: Love Basketball and Football
+- 🌱 I’m currently learning Backend Development
+- 💞️ I’m looking to collaborate
+- 📫 reach me on LinkedIn https://www.linkedin.com/in/olorunnifemi-oluniyi/
+- 😄 Pronouns: Him
+- ⚡ Fun fact: Love Sports and Engineering
 
 <!---
 Mmapul/Mmapul is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
