@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Mmapule
+- 👋 Hi, I’m Nifemi Joshua Oluniyi
 - 🌱 I’m currently learning Backend Development
-- 💞️ I’m looking to collaborate
+- 💞️ I Build Responsive Websites
 - 📫 reach me on LinkedIn https://www.linkedin.com/in/olorunnifemi-oluniyi/
 - 😄 Pronouns: Him
 - ⚡ Fun fact: Love Sports and Engineering
